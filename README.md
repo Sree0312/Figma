@@ -32,89 +32,14 @@ Figma
 # CODE:
 index.html
 ```
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Campus Connect 2026</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Event Registration</title>
 
-<body>
-
-<header>
-    <h1>CAMPUS CONNECT 2026</h1>
-    <p>Discover Your Talent, Celebrate Your Campus!</p>
-</header>
-
-<nav>
-    <a href="index.html">Home</a>
-    <a href="events.html">Events</a>
-    <a href="register.html">Register</a>
-    <a href="thankyou.html">Contact</a>
-</nav>
-
-<section>
-    <h2>Welcome to Campus Connect!</h2>
-
-    <p>
-        Campus Connect 2026 is a special college event
-        platform where students can explore different
-        activities, showcase their skills and participate
-        in exciting competitions.
-    </p>
-
-    <p>
-        Get ready to experience creativity, entertainment,
-        teamwork and unforgettable campus memories.
-        Join us and make this celebration special!
-    </p>
-</section>
-
-<section>
-    <h2>Why Participate?</h2>
-
-    <div class="event-card">
-        <h3>Show Your Talent</h3>
-        <p>Discover opportunities to present your skills.</p>
-    </div>
-
-    <div class="event-card">
-        <h3>Meet New People</h3>
-        <p>Connect with students and build new friendships.</p>
-    </div>
-
-    <div class="event-card">
-        <h3>Enjoy the Experience</h3>
-        <p>Take part in exciting activities and competitions.</p>
-    </div>
-</section>
-
-<section>
-    <h2>Be Part of the Celebration!</h2>
-    <p style="text-align:center;">
-        Explore our events and register for your favourite activity.
-    </p>
-
-    <center>
-        <a href="events.html">
-            <button>EXPLORE EVENTS</button>
-        </a>
-    </center>
-</section>
-
-<footer>
-    <p>© 2026 Campus Connect | Designed by Gopikha</p>
-</footer>
-
-</body>
-</html>
-```
-style.css
-```
-
+<style>
 * {
     margin: 0;
     padding: 0;
@@ -122,400 +47,317 @@ style.css
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f2f7f7;
-    color: #243746;
+    font-family: 'Segoe UI', sans-serif;
+    background: #17152f;
+    padding: 30px 15px;
 }
 
-header {
-    background-color: #142d4e;
-    color: white;
+h1 {
     text-align: center;
-    padding: 35px 20px;
-}
-
-header h1 {
-    font-size: 32px;
-    margin-bottom: 10px;
-}
-
-nav {
-    background-color: #087e8b;
-    padding: 16px;
-    text-align: center;
-}
-
-nav a {
     color: white;
-    text-decoration: none;
-    margin: 15px;
-    font-weight: bold;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
 }
 
-nav a:hover {
-    color: #ffcf56;
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
 }
 
-section {
+.screen {
+    width: 250px;
+    min-height: 510px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 25px;
+    box-shadow: 0 12px 30px #0005;
+    transition: 0.3s;
+}
+
+.screen:hover {
+    transform: translateY(-8px);
+}
+
+.header {
     background: white;
-    width: 85%;
-    max-width: 850px;
-    margin: 30px auto;
-    padding: 28px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px #ccd9df;
-}
-
-h2 {
-    color: #087e8b;
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-.event-card {
-    background-color: #e5f4f3;
-    padding: 18px;
-    margin: 15px 0;
-    border-left: 5px solid #087e8b;
-    border-radius: 8px;
-}
-
-label {
-    display: block;
-    margin-top: 15px;
-    font-weight: bold;
-}
-
-input, select, textarea {
-    width: 100%;
+    color: #312e81;
     padding: 12px;
-    margin-top: 7px;
-    border: 1px solid #b7cbd0;
-    border-radius: 6px;
-    font-size: 15px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.header span {
+    color: #db2777;
+}
+
+.screen1 {
+    background: linear-gradient(160deg,#c4b5fd,#8b5cf6);
+    color: white;
+}
+
+.screen1 h2 {
+    margin: 55px 0 35px;
+    font-size: 25px;
 }
 
 button {
-    background-color: #087e8b;
-    color: white;
-    padding: 13px 25px;
+    width: 170px;
+    padding: 13px;
+    margin: 10px;
     border: none;
-    border-radius: 7px;
-    margin-top: 20px;
-    cursor: pointer;
+    border-radius: 25px;
+    background: #312e81;
+    color: white;
     font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
 button:hover {
-    background-color: #142d4e;
+    background: #db2777;
+    transform: scale(1.05);
 }
 
-footer {
-    background-color: #142d4e;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    margin-top: 30px;
+.screen2 {
+    background: linear-gradient(160deg,#f5d0fe,#c084fc);
+    color: #581c87;
 }
 
-@media (max-width: 600px) {
-    nav a {
-        display: inline-block;
-        margin: 8px;
+.screen2 h2 {
+    margin-bottom: 25px;
+    font-size: 29px;
+}
+
+.screen2 ul {
+    text-align: left;
+    padding-left: 20px;
+    line-height: 2.2;
+    font-weight: 600;
+}
+
+.screen3 {
+    background: linear-gradient(160deg,#bfdbfe,#60a5fa);
+    color: #1e3a8a;
+}
+
+.screen3 h2 {
+    margin-bottom: 20px;
+}
+
+.screen3 form {
+    text-align: left;
+}
+
+.screen3 label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.screen3 input,
+.screen3 select {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 15px;
+    margin-top: 5px;
+    outline: none;
+}
+
+.screen3 input:focus,
+.screen3 select:focus {
+    box-shadow: 0 0 0 2px #7c3aed;
+}
+
+.screen3 button {
+    width: 100%;
+    margin: 22px 0;
+    background: #1e40af;
+}
+
+.screen4 {
+    background: linear-gradient(160deg,#fbcfe8,#f472b6);
+    color: #831843;
+}
+
+.screen4 h2 {
+    margin: 65px 0 30px;
+    font-size: 27px;
+}
+
+.screen4 p {
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 2;
+}
+
+@media(max-width:600px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
     }
 
-    section {
-        width: 92%;
+    .screen {
+        width: 290px;
+    }
+
+    h1 {
+        font-size: 22px;
     }
 }
-```
-register.html
-```
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Registration</title>
-    <link rel="stylesheet" href="style.css">
+</style>
 </head>
 
 <body>
 
-<header>
-    <h1>STUDENT REGISTRATION</h1>
-    <p>Register Yourself and Be Part of Campus Connect 2026!</p>
-</header>
+<h1>COLLEGE EVENT REGISTRATION</h1>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="events.html">Events</a>
-    <a href="register.html">Register</a>
-    <a href="thankyou.html">Contact</a>
-</nav>
+<div class="container">
 
-<section>
+<!-- SCREEN 1 -->
+
+<div class="screen screen1">
+
+    <div class="header">
+        ✦ SAVEETHA<br>
+        ENGINEERING COLLEGE<br>
+        <span>AUTONOMOUS</span>
+    </div>
+
+    <h2>Event Registration<br>2026-27</h2>
+
+    <button onclick="showEvents()">Register</button>
+    <button onclick="showEvents()">Login</button>
+
+</div>
+
+<!-- SCREEN 2 -->
+
+<div class="screen screen2" id="events">
+
+    <div class="header">
+        ✦ SAVEETHA<br>
+        ENGINEERING COLLEGE<br>
+        <span>AUTONOMOUS</span>
+    </div>
+
+    <h2>Events</h2>
+
+    <ul>
+        <li>Treasure Hunt</li>
+        <li>Tech War</li>
+        <li>Circuit Circus</li>
+        <li>Skill Events</li>
+        <li>Sports Events</li>
+        <li>Music Event</li>
+        <li>Flash Mob</li>
+        <li>Debate Clubs</li>
+        <li>Meet and Greet</li>
+    </ul>
+
+</div>
+
+<!-- SCREEN 3 -->
+
+<div class="screen screen3" id="registration">
+
+    <div class="header">
+        ✦ SAVEETHA<br>
+        ENGINEERING COLLEGE<br>
+        <span>AUTONOMOUS</span>
+    </div>
+
     <h2>Registration Form</h2>
 
-    <form action="thankyou.html" method="get">
+    <form onsubmit="registerEvent(event)">
 
-        <label>Full Name</label>
-        <input type="text" name="studentname"
-        placeholder="Enter your full name" required>
+        <label>Name</label>
+        <input type="text" placeholder="Enter Name" required>
 
         <label>Register Number</label>
-        <input type="text" name="regno"
-        placeholder="Enter your register number" required>
+        <input type="text" placeholder="Enter Register Number" required>
 
-        <label>Email Address</label>
-        <input type="email" name="email"
-        placeholder="Enter your email address" required>
+        <label>Email ID</label>
+        <input type="email" placeholder="Enter Email" required>
 
-        <label>Phone Number</label>
-        <input type="tel" name="phone"
-        placeholder="Enter your phone number"
-        pattern="[0-9]{10}" required>
-
-        <label>Gender</label>
-        <select name="gender" required>
-            <option value="">Choose Gender</option>
-            <option>Male</option>
-            <option>Female</option>
-            <option>Other</option>
+        <label>Event</label>
+        <select required>
+            <option value="">Select Event</option>
+            <option>Treasure Hunt</option>
+            <option>Tech War</option>
+            <option>Circuit Circus</option>
+            <option>Skill Events</option>
+            <option>Sports Events</option>
+            <option>Music Event</option>
+            <option>Flash Mob</option>
+            <option>Debate Clubs</option>
+            <option>Meet and Greet</option>
         </select>
 
-        <label>Department</label>
-        <select name="department" required>
-            <option value="">Select Department</option>
-            <option>Computer Science and Engineering</option>
-            <option>Information Technology</option>
-            <option>Artificial Intelligence and Data Science</option>
-            <option>Electronics and Communication</option>
-            <option>Mechanical Engineering</option>
-        </select>
-
-        <label>Select Your Event</label>
-        <select name="event" required>
-            <option value="">Choose an Event</option>
-            <option>Coding Challenge</option>
-            <option>Robotics Competition</option>
-            <option>Poster Presentation</option>
-            <option>Quiz Competition</option>
-            <option>Singing Competition</option>
-            <option>Dance Performance</option>
-            <option>Drama Performance</option>
-            <option>Fashion Show</option>
-            <option>Cricket</option>
-            <option>Badminton</option>
-            <option>Running Race</option>
-            <option>Football</option>
-        </select>
-
-        <label>Why do you want to participate?</label>
-        <textarea name="description" rows="4"
-        placeholder="Write a few words about yourself"></textarea>
-
-        <center>
-            <button type="submit">SUBMIT REGISTRATION</button>
-        </center>
+        <button type="submit">Register</button>
 
     </form>
-</section>
 
-<footer>
-    <p>© 2026 Campus Connect | Designed by Gopikha</p>
-</footer>
+</div>
 
-</body>
-</html>
-```
-events.html
-```
+<!-- SCREEN 4 -->
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Campus Events</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+<div class="screen screen4" id="thankyou">
 
-<body>
-
-<header>
-    <h1>EXPLORE OUR EVENTS</h1>
-    <p>Find Your Passion and Join the Celebration!</p>
-</header>
-
-<nav>
-    <a href="index.html">Home</a>
-    <a href="events.html">Events</a>
-    <a href="register.html">Register</a>
-    <a href="thankyou.html">Contact</a>
-</nav>
-
-<section>
-    <h2>Technical Events</h2>
-
-    <div class="event-card">
-        <h3>💻 Coding Challenge</h3>
-        <p>Test your programming knowledge through exciting coding problems.</p>
+    <div class="header">
+        ✦ SAVEETHA<br>
+        ENGINEERING COLLEGE<br>
+        <span>AUTONOMOUS</span>
     </div>
 
-    <div class="event-card">
-        <h3>🤖 Robotics Competition</h3>
-        <p>Show your innovation and creativity through robotics.</p>
-    </div>
-
-    <div class="event-card">
-        <h3>🎨 Poster Presentation</h3>
-        <p>Present your ideas through creative posters.</p>
-    </div>
-
-    <div class="event-card">
-        <h3>🧠 Quiz Competition</h3>
-        <p>Challenge your knowledge and compete with other students.</p>
-    </div>
-</section>
-
-<section>
-    <h2>Cultural Events</h2>
-
-    <div class="event-card">
-        <h3>🎤 Singing Competition</h3>
-        <p>Showcase your voice and musical talent.</p>
-    </div>
-
-    <div class="event-card">
-        <h3>💃 Dance Performance</h3>
-        <p>Express yourself through different dance styles.</p>
-    </div>
-
-    <div class="event-card">
-        <h3>🎭 Drama Performance</h3>
-        <p>Bring stories to life through acting.</p>
-    </div>
-
-    <div class="event-card">
-        <h3>👗 Fashion Show</h3>
-        <p>Display your creativity and style on stage.</p>
-    </div>
-</section>
-
-<section>
-    <h2>Sports Events</h2>
-
-    <div class="event-card">
-        <h3>🏏 Cricket</h3>
-        <p>Participate in an exciting team competition.</p>
-    </div>
-
-    <div class="event-card">
-        <h3>🏸 Badminton</h3>
-        <p>Show your speed and coordination.</p>
-    </div>
-
-    <div class="event-card">
-        <h3>🏃 Running Race</h3>
-        <p>Take part in our track competition.</p>
-    </div>
-
-    <div class="event-card">
-        <h3>⚽ Football</h3>
-        <p>Enjoy the spirit of teamwork and sportsmanship.</p>
-    </div>
-</section>
-
-<section style="text-align:center;">
-    <h2>Ready to Participate?</h2>
-    <p>Choose your favourite event and complete your registration.</p>
-
-    <a href="register.html">
-        <button>REGISTER NOW</button>
-    </a>
-</section>
-
-<footer>
-    <p>© 2026 Campus Connect | Designed by Gopikha</p>
-</footer>
-
-</body>
-</html>
-```
-thankyou.html
-```
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thank You - Campus Connect</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-<header>
-    <h1>CAMPUS CONNECT 2026</h1>
-    <p>We're Happy to Have You Here!</p>
-</header>
-
-<nav>
-    <a href="index.html">Home</a>
-    <a href="events.html">Events</a>
-    <a href="register.html">Register</a>
-    <a href="thankyou.html">Contact</a>
-</nav>
-
-<section style="text-align:center;">
-
-    <h2>Thank You!</h2>
-
-    <h1 style="font-size:55px;">🎉</h1>
-
-    <h3>Your Registration Has Been Submitted!</h3>
+    <h2>THANK YOU!!!</h2>
 
     <p>
-        Thank you for showing interest in Campus Connect 2026.
-        We appreciate your participation.
+        Thanks for registering!<br>
+        We are eagerly waiting for your participation!
     </p>
 
-    <p>
-        Get ready for an exciting experience filled with
-        creativity, learning and entertainment.
-    </p>
+</div>
 
-    <br>
+</div>
 
-    <h3>Contact Information</h3>
+<script>
 
-    <p><b>Event Coordinator:</b> Campus Connect Team</p>
-    <p><b>Email:</b> campusconnect@gmail.com</p>
-    <p><b>Phone:</b> 9876543210</p>
-    <p><b>Venue:</b> College Auditorium</p>
+function showEvents() {
+    document.getElementById("events").scrollIntoView({
+        behavior: "smooth"
+    });
 
-    <a href="index.html">
-        <button>BACK TO HOME</button>
-    </a>
+    document.getElementById("registration").scrollIntoView({
+        behavior: "smooth"
+    });
+}
 
-</section>
+function registerEvent(event) {
+    event.preventDefault();
 
-<footer>
-    <p>© 2026 Campus Connect | Designed by Gopikha</p>
-</footer>
+    alert("Thank you! Your registration is successful.");
+
+    document.getElementById("thankyou").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+</script>
 
 </body>
 </html>
+
 ```
 # OUTPUT:
-<img width="1897" height="873" alt="image" src="https://github.com/user-attachments/assets/1a50d513-ae1a-4b36-9046-296f2d54628a" />
-<img width="1900" height="853" alt="image" src="https://github.com/user-attachments/assets/d1e453d8-39aa-4d58-9774-01b806ec30aa" />
-<img width="1893" height="875" alt="image" src="https://github.com/user-attachments/assets/a099b92b-10c0-4a10-b1b8-f4b52f3f567c" />
-<img width="1880" height="852" alt="image" src="https://github.com/user-attachments/assets/2d209620-365a-47a9-b50c-77458b723473" />
-<img width="1822" height="928" alt="image" src="https://github.com/user-attachments/assets/680b428a-0ff3-4f10-bbaf-9b2e1902b6a8" />
-<img width="1897" height="856" alt="image" src="https://github.com/user-attachments/assets/805f33c6-2a8c-4838-b77b-0d0dd8fea077" />
-<img width="1896" height="797" alt="image" src="https://github.com/user-attachments/assets/cd6a75cf-40a6-4dbe-aa7e-54fdaec04c36" />
-# RESULT:
+<img width="1867" height="847" alt="Screenshot 2026-12-10 094101" src="https://github.com/user-attachments/assets/a5967ef2-f4c1-4b6d-b7d0-13058450e0a9" />
+
+RESULT:
+
 The program to design, develop and deploy a web application for event registration is completed successfully.
